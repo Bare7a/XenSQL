@@ -466,17 +466,17 @@ wails3 task build       # or: wails3 task package  (platform bundle/installer)
 | Backend       | [Go](https://go.dev/)                                                       | 1.27        |
 | Desktop       | [Wails](https://v3.wails.io/)                                               | 3.1         |
 | UI            | [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) | 19.3 / 7.0  |
-| Editor        | [Monaco Editor](https://microsoft.github.io/monaco-editor/)                 | 0.57        |
+| Editor        | [Monaco Editor](https://microsoft.github.io/monaco-editor/)                 | 0.58        |
 | PostgreSQL    | [pgx](https://github.com/jackc/pgx)                                         | 5.13        |
-| MySQL         | [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql)               | 1.10        |
-| SQLite        | [modernc.org/sqlite](https://pkg.go.dev/modernc.org/sqlite)                 | 1.62        |
+| MySQL         | [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql)               | 1.11        |
+| SQLite        | [modernc.org/sqlite](https://pkg.go.dev/modernc.org/sqlite)                 | 1.64        |
 | Tables        | [TanStack Virtual](https://tanstack.com/virtual)                            | 3.14        |
 | State         | [Zustand](https://zustand-demo.pmnd.rs/)                                    | 5.1         |
-| Icons         | [Lucide](https://lucide.dev/)                                               | 1.72        |
-| i18n          | [i18next](https://www.i18next.com/)                                         | 27.1        |
-| Build         | [Vite](https://vite.dev/)                                                   | 8.3         |
+| Icons         | [Lucide](https://lucide.dev/)                                               | 1.91        |
+| i18n          | [i18next](https://www.i18next.com/)                                         | 27.2        |
+| Build         | [Vite](https://vite.dev/)                                                   | 8.4         |
 | Lint / format | [Biome](https://biomejs.dev/)                                               | 2.6         |
-| Tests         | [Vitest](https://vitest.dev/) + [Playwright](https://playwright.dev/)       | 5.1 / 1.65  |
+| Tests         | [Vitest](https://vitest.dev/) + [Playwright](https://playwright.dev/)       | 5.1 / 1.66  |
 
 ---
 

@@ -1,10 +1,12 @@
 {
 	"fixed": {
-		"file_version": "1.5.3"
+		"file_version": "1.5.5",
+		"product_version": "1.5.5"
 	},
 	"info": {
-		"0000": {
-			"ProductVersion": "1.5.3",
+		"0409": {
+			"FileVersion": "1.5.5",
+			"ProductVersion": "1.5.5",
 			"CompanyName": "Bare7a",
 			"FileDescription": "A fast, native SQL client built with Go, Wails and React.",
 			"LegalCopyright": "(c) 2026, Bare7a",
