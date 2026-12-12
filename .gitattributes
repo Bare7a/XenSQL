@@ -1,0 +1,4 @@
+# These run inside Linux (the cross-build image, the .deb/.rpm packages), where CRLF
+# line endings break them, so keep LF even on Windows checkouts.
+Dockerfile* text eol=lf
+*.sh text eol=lf
